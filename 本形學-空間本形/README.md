@@ -105,6 +105,6 @@
 
 [www.longreat.net](http://www.longreat.net)
 
-张长丰 [gamma@livemail.tw](mailto:gamma@livemail.tw)
+張長豐 [gamma@livemail.tw](mailto:gamma@livemail.tw)
 
-张楟颍 [mindaiworks@gmail.com](mailto:mindaiworks@gmail.com)
+張楟潁 [mindaiworks@gmail.com](mailto:mindaiworks@gmail.com)
