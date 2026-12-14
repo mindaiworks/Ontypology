@@ -75,7 +75,7 @@
 
 # 模型應用  Model Application
 
-## [RUA 與 Mind AI](Applications/RUA&Mind_AI) ｜<a href="https://youtu.be/CE9dHAUEUaI>⏯️簡報影片</a> 
+## [RUA 與 Mind AI](Applications/RUA&Mind_AI) ｜<a href="https://youtu.be/CE9dHAUEUaI">⏯️簡報影片</a> 
 
 ## [VLA 與 Mind AI](Applications/VLA&Mind_AI) ｜<a href="https://youtu.be/qwmncxWHHWI">🎥影片</a>｜<a href="https://youtu.be/YuUrR6M46g0">⏯️簡報影片</a> 
 
