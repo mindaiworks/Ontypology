@@ -75,7 +75,7 @@
 
 # 模型應用  Model Application
 
-## [JEPA 與 Mind AI](Applications/JEPA%26Mind%20AI) ｜<a href="https://youtu.be/BBdnixpVr00">⏯️簡報影片
+## [JEPA 與 Mind AI](Applications/JEPA%26Mind%20AI)｜<a href="https://youtu.be/ve5BL6Wk-DQ">🎥影片</a> ｜<a href="https://youtu.be/BBdnixpVr00">⏯️簡報影片
 
 ## [RUA 與 Mind AI](Applications/RUA&Mind_AI) ｜<a href="https://youtu.be/ftj7VTwJ4dY">🎥影片</a>｜<a href="https://youtu.be/CE9dHAUEUaI">⏯️簡報影片
 
